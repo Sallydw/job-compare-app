@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <TextView
+        android:id="@+id/jobIndex"
+        android:layout_width="40dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textColor="#000000"
+        tools:text="1"/>
+
+    <TextView
+        android:id="@+id/jobTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:textSize="15sp"
+        android:textColor="#000000"
+        tools:text="Senior Engineer"/>
+
+    <TextView
+        android:id="@+id/jobCompany"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:textSize="15sp"
+        android:textColor="#000000"
+        tools:text="Alpha Corp"/>
+
+    <TextView
+        android:id="@+id/jobScore"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textColor="#000000"
+        android:gravity="end"
+        tools:text="145.2"/>
+
+    <TextView
+        android:id="@+id/jobTag"
+        android:layout_width="60dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:textColor="#4CAF50"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:visibility="visible"
+        tools:text="Current"/>
+
+</LinearLayout>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD"
+    android:orientation="vertical"
+    tools:ignore="HardcodedText,Autofill,ButtonStyle"
+    tools:context=".enterJobOfferActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:descendantFocusability="beforeDescendants">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter Job Offer"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#1976D2"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add a new job offer to compare"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:fontFamily="sans-serif"
+            android:layout_marginBottom="8dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#BDBDBD"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Title"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerTitle"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter job title"
+            android:inputType="text"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Company"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerCompany"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter company name"
+            android:inputType="text"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="City"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerCity"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter city"
+            android:inputType="text"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="State"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerState"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter state"
+            android:inputType="text"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cost of Living Index"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerCostOfLiving"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter cost of living index"
+            android:inputType="numberDecimal"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yearly Salary (USD)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerYearlySalary"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter yearly salary"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yearly Bonus (USD)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerYearlyBonus"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter yearly bonus"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="401(k) Match (%)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offer401"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter 401k match percentage"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Internet Stipend ($0-$360/year)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerInternetStipend"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter internet stipend"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Accident Insurance ($0-$50,000/year)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerAccidentInsurance"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter accident insurance amount"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="2dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tuition Reimbursement ($0-$12,000/year)"
+            android:textSize="15sp"
+            android:textColor="#000000"
+            android:fontFamily="sans-serif-medium"/>
+
+        <EditText
+            android:id="@+id/offerTuitionReimbursement"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Enter tuition reimbursement"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:elevation="2dp"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Buttons outside of ScrollView -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#E3F2FD">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <Button
+                    android:id="@+id/cancelOffer"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:text="Cancel"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#717171"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginEnd="8dp"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+                <Button
+                    android:id="@+id/saveOffer"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:text="Save Offer"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#4CAF50"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginStart="8dp"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/saveAndAddAnother"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:text="Save &amp; Add Another"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#1565C0"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="13sp"
+                    android:layout_marginEnd="8dp"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+                <Button
+                    android:id="@+id/saveAndCompare"
+                    android:layout_width="0dp"
+                    android:layout_height="60dp"
+                    android:layout_weight="1"
+                    android:text="Save &amp; Compare"
+                    android:textAllCaps="false"
+                    android:backgroundTint="#FF9800"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="13sp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginBottom="24dp"
+                    android:elevation="4dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
